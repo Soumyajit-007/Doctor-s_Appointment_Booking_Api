@@ -20,8 +20,7 @@
     "express-rate-limit": "^8.7.6",
     "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.5",
-    "nodemailer": "^10.6.7"
+    "mongoose": "^9.13.5"
   },
   "devDependencies": {
     "mongodb-memory-server-core": "^12.0.0",
